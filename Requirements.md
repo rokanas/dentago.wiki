@@ -1,0 +1,43 @@
+## Functional Requirements
+- FR1: The system shall provide a web-based graphical user interface for patients.
+- FR2: The system’s patient user interface shall have a navigable map view of the Gothenburg area.
+- FR3: The system’s patient user interface shall allow users to reserve/book a time slot for a dentist appointment.
+- FR4: The system’s patient user interface shall allow users to cancel reserved/booked time slots.
+- FR5: The system shall have a notification system for users.
+  - FR5.1: The system shall notify the patient through email and on the website when suitable slots become available.
+  - FR5.2: The system shall notify the user about the state of their reservation (confirmed, rejected, or canceled).
+- FR6: The system shall react to simultaneous bookings by making changes in availability visible in the patient interface.
+- FR7: The system shall be usable in a range of different devices such as smartphones, laptops, and tablets.
+
+
+## User Stories
+- US1: As a patient, I want to have a graphical user interface, so that I can interact with the system in an intuitive way. [FR1]
+  - Acceptance Criteria
+     - The user interface allows the user to navigate through 4 different sub-pages. Profile, Book Appointment, Your Appointments, and Preferences.
+     - The Profile page displays standard user information such as name, age, address, email, and phone number.
+     - The Profile page displays the user’s upcoming appointments. (Placeholder data).
+- US2: As a patient, I want to have a navigable map, so that I can select the nearest dentist clinic to me. [FR2]
+   - Acceptance Criteria
+      - The Home page displays a navigable map that shows the different dentists clinics available.
+      - The map is resizable. The user can zoom in/out and maximize/minimize it.
+- US3: As a patient, I want to be able to select and book time slots for my dentist appointments, so that I can book a dentist appointment. [FR3]
+   - Acceptance Criteria
+     - The Book Appointment page allows the user to select an available slot and book it.
+- US4: As a patient, I want to be able cancel my reserved/booked appointments, so that I can cancel my unwanted reserved/booked appointments at will. [FR4]
+   - Acceptance Criteria
+     - The Your Appointments page, allows the user to select a booked appointment and cancel it.
+- US5: As a patient, I want to be able to put in a preferred time-window, so that I can be notified when a slot becomes available for booking. [FR5.1]
+  - Acceptance Criteria
+     - The Preferences page shows a time-window that starts at 8:00 and ends at 17:00
+     - The user can select a preferred period of the time-window
+- US6: As a patient, I want to be notified about the state of my appointment, so that I can be informed and prepare accordingly. [FR5.2]
+  - Acceptance Criteria
+    - If the next appointment has not changed, the user gets a notification 1 day before with the appropriate status.
+    - If the next appointment has been moved or canceled, the user gets a notification with appropriate instructions.
+- US7: As a patient, I want to see changes in availability of appointment time slots, so that I can see if any become available or unavailable in real time. [FR6]
+   - Acceptance Criteria
+     - If an available slot is booked while a user is looking for an appointment in the Book Appointment page, the page gets updated accordingly in real time.
+     - If a user tries to book an already booked appointment, the page sends an appropriate response message.
+- US8: As a user, I want to access the website on my mobile device, so that I can access it on the go. [FR7]
+   - Acceptance Criteria
+      - The main user interface is responsive for at least 3 different screen sizes.

@@ -1,9 +1,0 @@
-- FR1: The system shall provide a web-based graphical user interface for patients.
-- FR2: The system’s patient user interface shall have a navigable map view of the Gothenburg area.
-- FR3: The system’s patient user interface shall allow users to reserve/book a time slot for a dentist appointment.
-- FR4: The system’s patient user interface shall allow users to cancel reserved/booked time slots.
-- FR5: The system shall have a notification system for users.
-  - FR5.1: The system shall notify the patient through email and on the website when suitable slots become available.
-  - FR5.2: The system shall notify the user about the state of their reservation (confirmed, rejected, or canceled).
-- FR6: The system shall react to simultaneous bookings by making changes in availability visible in the patient interface.
-- FR7: The system shall be usable in a range of different devices such as smartphones, laptops, and tablets.
