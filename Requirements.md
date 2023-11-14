@@ -51,13 +51,13 @@
 
 ## Quality Attribute Scenarios
 Availability
-- To be added
+![QAS_availability](uploads/2c2b5cf42129ebdbb53142304e2b1209/QAS_availability.jpg)
 
 Performance
-- To be added
+![QAS_performance](uploads/07d035cf31baa6ec71ddb7cd870b6762/QAS_performance.jpg)
 
 Testability
-- To be added
+![QAS_testability](uploads/e21e3360d5619c4c1a43ac27ed877ca9/QAS_testability.jpg)
 
 ## Constraints
 - The system must be ready by January 9th, 2024.
