@@ -41,3 +41,20 @@
 - US8: As a user, I want to access the website on my mobile device, so that I can access it on the go. [FR7]
    - Acceptance Criteria
       - The main user interface is responsive for at least 3 different screen sizes.
+
+## Quality Attribute Requirements
+- QAR1: The system shall appropriately handle standard errors leading to 99.99% uptime.  [availability]
+- QAR2: The system shall handle all processes efficiently such that the spare capacitypercentage of utilization of services is exactly proportional to the number of working services [performance]
+   - “Resource-handling shall be mindful, e.g. stopped components must unsubscribe from the MQTT broker fulfilling the contract.” - from assignment description
+- QAR3: The system shall have testable components and use reasonable testing strategies such as unit and integration testing with a 90% chance of finding a fault by next test. [testability]
+
+
+## Quality Attribute Scenarios
+Availability
+- To be added
+
+Performance
+- To be added
+
+Testability
+- To be added
