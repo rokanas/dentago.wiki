@@ -58,3 +58,9 @@ Performance
 
 Testability
 - To be added
+
+## Constraints
+- The system must be ready by January 9th, 2024.
+- The system must use MQTT for intercommunication in the backend/server side/middleware.
+- The system must consist of at least four distributed components that are unaware of the physical location of the others (distribution transparency).
+- The system must run components in different processes.
