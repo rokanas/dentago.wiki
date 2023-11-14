@@ -16,7 +16,7 @@ The Dentago project aims to create a distributed system that connects dentists w
 
 2. **Logic Layer > Service-Oriented Architecture (SOA)**: We have chosen the SOA architectural pattern to have loose coupling between the different business logic services, and thus enable a more scalable approach. We also benefit from being able to use different technologies and programming languages in different services, and we are also more capable of aligning our architecture to the nature of the business (which naturally keeps it more understandable and manageable).
 
-3. **Logic Layer > Publish/Subscribe (Pub/Sub)**: We have chosen the Publish/Subscribe architectural pattern to facilitate communication between system service components. Pub/Sub provides efficient real-time asynchronous communication and promotes scalability. It also decouples components and devices, making it easier to add, repair, or replace physical hardware.
+3. **Logic Layer > Publish/Subscribe (Pub/Sub)**: We have chosen the Publish/Subscribe architectural pattern to facilitate communication between system service components. Pub/Sub provides efficient real-time asynchronous communication and promotes scalability. It also decouples the different components, making it easier to modify each or add new ones.
 
 
 ## Consequences
@@ -36,7 +36,7 @@ The Dentago project aims to create a distributed system that connects dentists w
 
 ## Considered Alternatives
 
-- **Microservices pattern**: Microservices introduce complexity and resource overhead, making them less suitable for integrating low-level physical devices. The network dependencies in microservices can negatively impact both performance and security, which are important considerations for our system.
+- **Microservices pattern**: Microservices introduce complexity and resource overhead that is needless for our use case. The network dependencies in microservices can negatively impact both performance, which is an important consideration for our system.
 
 - **Pipe-Filter pattern**: Pipe-Filter is not suitable for our system as it primarily serves data transformation purposes and is not well-suited for interactive systems. It also has weaknesses in terms of performance.
 
