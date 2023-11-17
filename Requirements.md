@@ -28,8 +28,8 @@
      - The Your Appointments page, allows the user to select a booked appointment and cancel it.
 - US5: As a patient, I want to be able to put in a preferred time-window, so that I can be notified when a slot becomes available for booking. [FR5.1]
   - Acceptance Criteria
-     - The Preferences page shows a time-window that starts at 8:00 and ends at 17:00
-     - The user can select a preferred period of the time-window
+     - The Preferences page shows a selection options for days of the week and time-windows for which the user can be notified about.
+     - The user can select whether or not they receive notifications.
 - US6: As a patient, I want to be notified about the state of my appointment, so that I can be informed and prepare accordingly. [FR5.2]
   - Acceptance Criteria
     - If the next appointment has not changed, the user gets a notification 1 day before with the appropriate status.
