@@ -8,6 +8,8 @@
   - FR5.2: The system shall notify the user about the state of their reservation (confirmed, rejected, or canceled).
 - FR6: The system shall react to simultaneous bookings by making changes in availability visible in the patient interface.
 - FR7: The system shall be usable in a range of different devices such as smartphones, laptops, and tablets.
+- FR8: The system shall allow dentists to manage their appointments such as seeing appointments and canceling appointments.
+- FR9: The system shall allow the creation/registration of clinics and dentists in the database.
 
 
 ## User Stories
