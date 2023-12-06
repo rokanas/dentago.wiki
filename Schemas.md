@@ -1,0 +1,106 @@
+# Schemas for the Dentago System
+
+## Clinics
+
+```js
+const mongoose = require('mongoose');
+
+const Schema = mongoose.Schema;
+
+const clinicSchema = new Schema({
+    id: {
+        type: String,
+        unique: true,
+        required: true
+    },
+    name: {
+        type: String,
+        required: true
+    },
+    address: {
+        type: String,
+        required: true
+    },
+    location: {
+        lat: {
+            type: Number,
+            required: true
+        },
+        lng: {
+            type: Number,
+            required: true
+        }
+    }
+    // TODO: add opening hours
+});
+
+module.exports = mongoose.model("Clinic", clinicSchema);
+
+```
+
+## Dentists
+
+```js
+const mongoose = require('mongoose');
+
+const Schema = mongoose.Schema;
+
+const dentistSchema = new Schema({
+    id: {
+        type: String,
+        unique: true,
+        required: true
+    },
+    name: {
+        type: String,
+        required: true
+    },
+    password: {
+        type: String,
+        required: true
+    },
+    clinic: {
+        type: Schema.Types.ObjectId, ref: "Clinic"
+    }
+});
+
+module.exports = mongoose.model("Dentist", dentistSchema);
+
+```
+
+```js
+
+const mongoose = require('mongoose');
+
+const Schema = mongoose.Schema;
+
+const timeslotSchema = new Schema({
+    clinic: {
+        type: Schema.Types.ObjectId,
+        ref: "Clinic",
+        required: true,
+    },
+    dentist: {
+        type: Schema.Types.ObjectId,
+        ref: "Dentist",
+        required: false,
+    },
+    patient: {
+        type: Schema.Types.ObjectId,
+        ref: "Patient",
+        required: false,
+    },
+    startTime: {
+        type: Date,
+        required: true,
+    },
+    endTime: {
+        type: Date,
+        required: true,
+    },
+});
+
+module.exports = mongoose.model("Timeslot", timeslotSchema);
+
+
+```
