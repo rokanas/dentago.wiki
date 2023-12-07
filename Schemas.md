@@ -68,6 +68,7 @@ module.exports = mongoose.model("Dentist", dentistSchema);
 
 ```
 
+## Timeslots (appointments)
 ```js
 
 const mongoose = require('mongoose');
