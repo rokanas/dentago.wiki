@@ -1,6 +1,6 @@
 # Schemas for the Dentago System
 
-## Clinics
+## Clinic
 ```js
 const mongoose = require('mongoose');
 
@@ -76,8 +76,7 @@ function isValidHoursArray(value) {
 module.exports = mongoose.model("Clinic", clinicSchema);
 ```
 
-## Dentists
-
+## Dentist
 ```js
 const mongoose = require('mongoose');
 
@@ -103,10 +102,9 @@ const dentistSchema = new Schema({
 });
 
 module.exports = mongoose.model("Dentist", dentistSchema);
-
 ```
 
-## Patients
+## Patient
 ```js
 const mongoose = require('mongoose');
 const Schema = mongoose.Schema;
@@ -147,7 +145,6 @@ const patientSchema = new Schema({
         unique: true
     }
 });
-
 module.exports = mongoose.model("Patient", patientSchema);
 ```
 
