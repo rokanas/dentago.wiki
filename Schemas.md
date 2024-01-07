@@ -74,6 +74,7 @@ function isValidHoursArray(value) {
 }
 
 module.exports = mongoose.model("Clinic", clinicSchema);
+
 ```
 
 ## Dentist
@@ -102,12 +103,94 @@ const dentistSchema = new Schema({
 });
 
 module.exports = mongoose.model("Dentist", dentistSchema);
+
 ```
 
 ## Patient
 ```js
 const mongoose = require('mongoose');
 const Schema = mongoose.Schema;
+const notificationSchema = require('./notification.js');
+
+const preferenceSchema = new Schema({
+    Monday: [{
+        type: Number,
+        min: 0,
+        max: 23,
+        unique: false,
+        required: false,
+        validate : {
+            validator : Number.isInteger,
+            message   : '{VALUE} is not an integer value'
+          }
+    }],
+    Tuesday: [{
+        type: Number,
+        min: 0,
+        max: 23,
+        unique: false,
+        required: false,
+        validate : {
+            validator : Number.isInteger,
+            message   : '{VALUE} is not an integer value'
+          }
+    }],
+    Wednesday: [{
+        type: Number,
+        min: 0,
+        max: 23,
+        unique: false,
+        required: false,
+        validate : {
+            validator : Number.isInteger,
+            message   : '{VALUE} is not an integer value'
+          }
+    }],
+    Thursday: [{
+        type: Number,
+        min: 0,
+        max: 23,
+        unique: false,
+        required: false,
+        validate : {
+            validator : Number.isInteger,
+            message   : '{VALUE} is not an integer value'
+          }
+    }],
+    Friday: [{
+        type: Number,
+        min: 0,
+        max: 23,
+        unique: false,
+        required: false,
+        validate : {
+            validator : Number.isInteger,
+            message   : '{VALUE} is not an integer value'
+          }
+    }],
+    Saturday: [{
+        type: Number,
+        min: 0,
+        max: 23,
+        unique: false,
+        required: false,
+        validate : {
+            validator : Number.isInteger,
+            message   : '{VALUE} is not an integer value'
+          }
+    }],
+    Sunday: [{
+        type: Number,
+        min: 0,
+        max: 23,
+        unique: false,
+        required: false,
+        validate : {
+            validator : Number.isInteger,
+            message   : '{VALUE} is not an integer value'
+          }
+    }]
+});
 
 const patientSchema = new Schema({
     id: {
@@ -143,9 +226,22 @@ const patientSchema = new Schema({
     refreshToken: {
         type: String,
         unique: true
+    },
+    notifications: [{
+        type: notificationSchema.schema, 
+        ref: "Notification",
+        default: [],
+        required: false
+    }],
+    schedulePreferences: {
+        type: preferenceSchema,
+        default: null,
+        required: false
     }
 });
+
 module.exports = mongoose.model("Patient", patientSchema);
+
 ```
 
 ## Timeslots (appointments)
