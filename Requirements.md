@@ -48,7 +48,7 @@
   * Acceptance Criteria
     * The Dentist API, allows dentists to register new slots.
     * The Dentist API allows dentists to cancel registered slots.
-- US10**:** As a clinic, I want to be able to register our institution in the system, so clients can book appointments with us. \[FR9\]
+- US10: As a clinic, I want to be able to register our institution in the system, so clients can book appointments with us. \[FR9\]
   * Acceptance Criteria:
     * The _Dentist API_, allows the creation/registration of clinics in the system.
     * The _Dentist API_ allows the creation of dentists for a given clinic in the system.
