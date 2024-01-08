@@ -17,8 +17,7 @@
 - US1: As a patient, I want to have a graphical user interface, so that I can interact with the system in an intuitive way. \[FR1\]
   - Acceptance Criteria
     - The user interface allows the user to navigate through 4 different sub-pages. Profile, Book Appointment, Your Appointments, and Preferences.
-    - The Profile page displays standard user information such as name, age, address, email, and phone number.
-    - The Profile page displays the user’s upcoming appointments. (Placeholder data).
+    - The Profile page displays the user’s upcoming appointments.
 - US2: As a patient, I want to have a navigable map, so that I can select the nearest dentist clinic to me. \[FR2\]
   - Acceptance Criteria
     - The Home page displays a navigable map that shows the different dentists clinics available.
@@ -28,14 +27,13 @@
     - The Book Appointment page allows the user to select an available slot and book it.
 - US4: As a patient, I want to be able cancel my reserved/booked appointments, so that I can cancel my unwanted reserved/booked appointments at will. \[FR4\]
   - Acceptance Criteria
-    - The Your Appointments page, allows the user to select a booked appointment and cancel it.
+    - The Your Appointments page allows the user to select a booked appointment and cancel it.
 - US5: As a patient, I want to be able to put in a preferred time-window, so that I can be notified when a slot becomes available for booking. \[FR5.1\]
   - Acceptance Criteria
     - The Preferences page shows a selection options for days of the week and time-windows for which the user can be notified about.
     - The user can select whether or not they receive notifications.
 - US6: As a patient, I want to be notified about the state of my appointment, so that I can be informed and prepare accordingly. \[FR5.2\]
   - Acceptance Criteria
-    - If the next appointment has not changed, the user gets a notification 1 day before with the appropriate status.
     - If the next appointment has been moved or canceled, the user gets a notification with appropriate instructions.
 - US7: As a patient, I want to see changes in availability of appointment time slots, so that I can see if any become available or unavailable in real time. \[FR6\]
   - Acceptance Criteria
@@ -43,7 +41,7 @@
     - If a user tries to book an already booked appointment, the page sends an appropriate response message.
 - US8: As a user, I want to access the website on my mobile device, so that I can access it on the go. \[FR7\]
   - Acceptance Criteria
-    - The main user interface is responsive for at least 3 different screen sizes.
+    - The main user interface is responsive for at least 2 different screen sizes.
 - US9: As a dentist, I want to be able to register/cancel my slots, so that I can manage my appointments accordingly. \[FR8\]
   * Acceptance Criteria
     * The Dentist API, allows dentists to register new slots.
