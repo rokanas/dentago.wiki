@@ -74,7 +74,6 @@ function isValidHoursArray(value) {
 }
 
 module.exports = mongoose.model("Clinic", clinicSchema);
-
 ```
 
 ## Dentist
@@ -103,7 +102,6 @@ const dentistSchema = new Schema({
 });
 
 module.exports = mongoose.model("Dentist", dentistSchema);
-
 ```
 
 ## Patient
@@ -241,7 +239,6 @@ const preferenceSchema = new Schema({
 });
 
 module.exports = mongoose.model("Patient", patientSchema);
-
 ```
 
 ## Timeslot (appointment)
@@ -291,7 +288,6 @@ const timeslotSchema = new Schema({
 });
 
 module.exports = mongoose.model("Timeslot", timeslotSchema);
-
 ```
 
 ## Notification
@@ -321,7 +317,6 @@ const notificationSchema = new Schema({
 }, { timestamps: true }); // Timestamp for the notification
 
 module.exports = mongoose.model("Notification", notificationSchema);
-
 ```
 
 ## LogCollection
@@ -371,5 +366,4 @@ const logCollectionSchema = new Schema({
 });
 
 module.exports = mongoose.model("LogCollection", logCollectionSchema);
-
 ```
