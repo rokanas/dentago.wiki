@@ -7,8 +7,8 @@
 - [Monitoring Service](#monitoring-service)
 - [Logging Service](#logging-service)
 
-### Dentist API
-**Publish**
+## Dentist API
+### Publish
 | Topic  | Payload | Description | Extra info | QoS |
 | ------ | ------- | ----------- | ---------- | --- |
 | `dentago/monitor/dentist/echo` | - | Sends a response to the ping to confirm that the service is online | - | 0 |
@@ -21,7 +21,7 @@
 | `dentago/dentist/login/+reqId` | `{ "message", "content": { object }, "response", "status": { "message", "code" } }` | Same as above + *response* = returns "SUCCESS" if login was successful | - | 0 |
 | `dentago/notifications/+patientId` | `{ "notification": { object }` | Forwards a notification to the Patient API | - | 0 |
 
-**Subscribe**
+### Subscribe
 | Topic  | Payload | Description | Extra info | QoS |
 | ------ | ------- | ----------- | ---------- | --- |
 | `dentago/dentist/creation/clinics` | `{ "clinic": { object }, "reqId" }` | Registers a clinic in the DB | - | 0 |
@@ -33,79 +33,79 @@
 | `dentago/dentist/login` | `{ "id", "password", "reqId" }` | Logs in a dentist in the system | - | 0 |
 | `dentago/monitor/dentist/ping` | - | Ping/echo monitor | After this topic is received, it forwards a message to the monitoring service. (echo) | 0 |
 
-### Patient API
-**Publish**
+## Patient API
+### Publish
 | Topic  | Payload | Description | Extra info | QoS |
 | ------ | ------- | ----------- | ---------- | --- |
 |        |         |             |            |     |
 |        |         |             |            |     |
 
-**Subscribe**
+### Subscribe
 | Topic  | Payload | Description | Extra info | QoS |
 | ------ | ------- | ----------- | ---------- | --- |
 |        |         |             |            |     |
 |        |         |             |            |     |
 
-### Authentication Service
-**Publish**
+## Authentication Service
+### Publish
 | Topic  | Payload | Description | Extra info | QoS |
 | ------ | ------- | ----------- | ---------- | --- |
 |        |         |             |            |     |
 |        |         |             |            |     |
 
-**Subscribe**
+### Subscribe
 | Topic  | Payload | Description | Extra info | QoS |
 | ------ | ------- | ----------- | ---------- | --- |
 |        |         |             |            |     |
 |        |         |             |            |     |
 
-### Availability Service
-**Publish**
+## Availability Service
+### Publish
 | Topic  | Payload | Description | Extra info | QoS |
 | ------ | ------- | ----------- | ---------- | --- |
 |        |         |             |            |     |
 |        |         |             |            |     |
 
-**Subscribe**
+### Subscribe
 | Topic  | Payload | Description | Extra info | QoS |
 | ------ | ------- | ----------- | ---------- | --- |
 |        |         |             |            |     |
 |        |         |             |            |     |
 
-### Booking Service
-**Publish**
+## Booking Service
+### Publish
 | Topic  | Payload | Description | Extra info | QoS |
 | ------ | ------- | ----------- | ---------- | --- |
 |        |         |             |            |     |
 |        |         |             |            |     |
 
-**Subscribe**
+### Subscribe
 | Topic  | Payload | Description | Extra info | QoS |
 | ------ | ------- | ----------- | ---------- | --- |
 |        |         |             |            |     |
 |        |         |             |            |     |
 
-### Monitoring Service
-**Publish**
+## Monitoring Service
+### Publish
 | Topic  | Payload | Description | Extra info | QoS |
 | ------ | ------- | ----------- | ---------- | --- |
 |        |         |             |            |     |
 |        |         |             |            |     |
 
-**Subscribe**
+### Subscribe
 | Topic  | Payload | Description | Extra info | QoS |
 | ------ | ------- | ----------- | ---------- | --- |
 |        |         |             |            |     |
 |        |         |             |            |     |
 
-### Logging Service
-**Publish**
+## Logging Service
+### Publish
 | Topic  | Payload | Description | Extra info | QoS |
 | ------ | ------- | ----------- | ---------- | --- |
 |        |         |             |            |     |
 |        |         |             |            |     |
 
-**Subscribe**
+### Subscribe
 | Topic  | Payload | Description | Extra info | QoS |
 | ------ | ------- | ----------- | ---------- | --- |
 |        |         |             |            |     |
