@@ -58,14 +58,18 @@
 ### Publish
 | Topic  | Payload | Description | Extra info | QoS |
 | ------ | ------- | ----------- | ---------- | --- |
-|        |         |             |            |     |
-|        |         |             |            |     |
+| `dentago/authentication/register/+reqId` | `{ "status": { "code", "message" }, "patient": { "id", "password", "firstName", "lastName", "refreshToken" }, "accessToken", "reqId" }` | Publish registration confirmation and newly created patient account data from authentication service, including access and refresh json web tokens. | *status* is a JSON object with attributes *code* (int) and *message*(String); *patient* is a JSON object containing the newly registered patient data, including their *refresh token* (String); *accessToken* is a String-form web token that stores client-side session info for user authentication; *reqId* is the uniquely generated id for this specific request (but it is not returned to the client in the HTTP response) | 0 |
+| `dentago/authentication/login/+reqId` | `{ "status": { "code", "message" }, "patient": { "id", "password", "refreshToken" }, "accessToken", "reqId" }` | Publish login confirmation and newly created patient account data from authentication service, including access and refresh json web tokens. | *status* is a JSON object with attributes *code* (int) and *message*(String); *patient* is a JSON object containing the newly registered patient data, including their *refresh token* (String); *accessToken* is a String-form web token that stores client-side session info for user authentication; *reqId* is the uniquely generated id for this specific request (but it is not returned to the client in the HTTP response) | 0 |
+| `dentago/authentication/logout/+reqId` | `{ "status": { "code", "message" }, "reqId" }` | Publish logout confirmation | *status* is a JSON object with attributes *code* (int) and *message*(String); *reqId* is the uniquely generated id for this specific request (but it is not returned to the client in the HTTP response) | 0 |
+| `dentago/authentication/refresh/+reqId` | `{ "status": { "code", "message" }, "accessToken", "reqId" }` | Publish token refresh confirmation and newly created patient access web token | *status* is a JSON object with attributes *code* (int) and *message*(String); *accessToken* is a String-form web token that stores client-side session info for user authentication; *reqId* is the uniquely generated id for this specific request (but it is not returned to the client in the HTTP response) | 0 |
 
 ### Subscribe
 | Topic  | Payload | Description | Extra info | QoS |
 | ------ | ------- | ----------- | ---------- | --- |
-|        |         |             |            |     |
-|        |         |             |            |     |
+| `dentago/authentication/register` | `{ "patient": { "id", "password", "firstName", "lastName", "refreshToken" }, "reqId" }` | Receive request from Patient API for registering new patient account in the database using the user-submitted information. | *patient* is a JSON object containing the newly registered patient data, including their *refresh token* (String); *reqId* is the uniquely generated id for this specific request (but it is not returned to the client in the HTTP response) | 0 |
+| `dentago/authentication/login` | `{ "id", "password", "reqId" }` | Receive request from Patient API for logging in patient using provided id and password. | *id* = the unique patient ID; *password* is the patient submitted password; *reqId* is the uniquely generated id for this specific request | 0 |
+| `dentago/authentication/logout` | `{ "id", "reqId" }` | Receive request from Patient API for logging out patient by deleting user access and refresh tokens. | *id* is the unique patient ID; *reqId* is the uniquely generated id for this specific request (but it is not returned to the client in the HTTP response) | 0 |
+| `dentago/authentication/refresh` | `{ "refreshToken", "reqId" }` | Receive request from Patient API to refresh user access token when it expires using refresh token. | *refreshToken* is a String; *reqId* is the uniquely generated id for this specific request (but it is not returned to the client in the HTTP response) | 0 |
 
 ## Availability Service
 ### Publish
