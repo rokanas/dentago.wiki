@@ -89,24 +89,24 @@
 ### Publish
 | Topic  | Payload | Description | Extra info | QoS |
 | ------ | ------- | ----------- | ---------- | --- |
-|        |         |             |            |     |
-|        |         |             |            |     |
+| - | - | - | - | - |
 
 ### Subscribe
 | Topic  | Payload | Description | Extra info | QoS |
 | ------ | ------- | ----------- | ---------- | --- |
-|        |         |             |            |     |
-|        |         |             |            |     |
+| - | - | - | - | - |
 
 ## Logging Service
 ### Publish
 | Topic  | Payload | Description | Extra info | QoS |
 | ------ | ------- | ----------- | ---------- | --- |
-|        |         |             |            |     |
-|        |         |             |            |     |
+| `dentago/monitor/logging/echo` | - | Sends echo to monitoring service | - | 2 |
 
 ### Subscribe
 | Topic  | Payload | Description | Extra info | QoS |
 | ------ | ------- | ----------- | ---------- | --- |
-|        |         |             |            |     |
-|        |         |             |            |     |
+| `dentago/authentication/#` | See [Authentication Service](#authentication-service) | Listens to all MQTT communications to and from authentication service | - | 2 |
+| `dentago/availability/#` | See [Availability Service](#availability-service) | Listens to all MQTT communications to and from availability service | - | 2 |
+| `dentago/booking/#` | See [Booking Service](#booking-service) | Listens to all MQTT communications to and from booking service | - | 2 |
+| `dentago/dentist/#` | See [Dentist API](#dentist-api) | Listens to all MQTT communications to and from Dentist API | - | 2 |
+| `dentago/monitor/logging/ping` | - | Receives ping from monitoring service | - | 2 |
