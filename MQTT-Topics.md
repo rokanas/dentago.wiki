@@ -8,43 +8,91 @@
 - [Logging Service](#logging-service)
 
 ### Dentist API
-| Publish |
+**Publish**
+| Topic  | Payload | Description | Extra info | QoS |
+| ------ | ------- | ----------- | ---------- | --- |
+|        |         |             |            |     |
+|        |         |             |            |     |
+
+**Subscribe**
 | Topic  | Payload | Description | Extra info | QoS |
 | ------ | ------- | ----------- | ---------- | --- |
 |        |         |             |            |     |
 |        |         |             |            |     |
 
 ### Patient API
+**Publish**
+| Topic  | Payload | Description | Extra info | QoS |
+| ------ | ------- | ----------- | ---------- | --- |
+|        |         |             |            |     |
+|        |         |             |            |     |
+
+**Subscribe**
 | Topic  | Payload | Description | Extra info | QoS |
 | ------ | ------- | ----------- | ---------- | --- |
 |        |         |             |            |     |
 |        |         |             |            |     |
 
 ### Authentication Service
+**Publish**
+| Topic  | Payload | Description | Extra info | QoS |
+| ------ | ------- | ----------- | ---------- | --- |
+|        |         |             |            |     |
+|        |         |             |            |     |
+
+**Subscribe**
 | Topic  | Payload | Description | Extra info | QoS |
 | ------ | ------- | ----------- | ---------- | --- |
 |        |         |             |            |     |
 |        |         |             |            |     |
 
 ### Availability Service
+**Publish**
+| Topic  | Payload | Description | Extra info | QoS |
+| ------ | ------- | ----------- | ---------- | --- |
+|        |         |             |            |     |
+|        |         |             |            |     |
+
+**Subscribe**
 | Topic  | Payload | Description | Extra info | QoS |
 | ------ | ------- | ----------- | ---------- | --- |
 |        |         |             |            |     |
 |        |         |             |            |     |
 
 ### Booking Service
+**Publish**
+| Topic  | Payload | Description | Extra info | QoS |
+| ------ | ------- | ----------- | ---------- | --- |
+|        |         |             |            |     |
+|        |         |             |            |     |
+
+**Subscribe**
 | Topic  | Payload | Description | Extra info | QoS |
 | ------ | ------- | ----------- | ---------- | --- |
 |        |         |             |            |     |
 |        |         |             |            |     |
 
 ### Monitoring Service
+**Publish**
+| Topic  | Payload | Description | Extra info | QoS |
+| ------ | ------- | ----------- | ---------- | --- |
+|        |         |             |            |     |
+|        |         |             |            |     |
+
+**Subscribe**
 | Topic  | Payload | Description | Extra info | QoS |
 | ------ | ------- | ----------- | ---------- | --- |
 |        |         |             |            |     |
 |        |         |             |            |     |
 
 ### Logging Service
+**Publish**
+| Topic  | Payload | Description | Extra info | QoS |
+| ------ | ------- | ----------- | ---------- | --- |
+|        |         |             |            |     |
+|        |         |             |            |     |
+
+**Subscribe**
 | Topic  | Payload | Description | Extra info | QoS |
 | ------ | ------- | ----------- | ---------- | --- |
 |        |         |             |            |     |
