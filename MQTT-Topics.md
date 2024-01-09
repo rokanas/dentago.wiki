@@ -1,3 +1,12 @@
+### Table of Contents
+- [Dentist API]()
+- [Patient API]()
+- [Authentication Service]()
+- [Availability Service]()
+- [Booking Service]()
+- [Monitoring Service]()
+- [Logging Service]()
+
 ### Dentist API
 | Topic  | Payload | Description | Extra info | QoS |
 | ------ | ------- | ----------- | ---------- | --- |
