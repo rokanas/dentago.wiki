@@ -8,6 +8,7 @@
 - [Logging Service](#logging-service)
 
 ### Dentist API
+| Publish |
 | Topic  | Payload | Description | Extra info | QoS |
 | ------ | ------- | ----------- | ---------- | --- |
 |        |         |             |            |     |
