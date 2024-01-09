@@ -1,1 +1,41 @@
-TODO: add MQTT topics
+### Dentist API
+| Topic  | Payload | Description | Extra info | QoS |
+| ------ | ------- | ----------- | ---------- | --- |
+|        |         |             |            |     |
+|        |         |             |            |     |
+
+### Patient API
+| Topic  | Payload | Description | Extra info | QoS |
+| ------ | ------- | ----------- | ---------- | --- |
+|        |         |             |            |     |
+|        |         |             |            |     |
+
+### Authentication Service
+| Topic  | Payload | Description | Extra info | QoS |
+| ------ | ------- | ----------- | ---------- | --- |
+|        |         |             |            |     |
+|        |         |             |            |     |
+
+### Availability Service
+| Topic  | Payload | Description | Extra info | QoS |
+| ------ | ------- | ----------- | ---------- | --- |
+|        |         |             |            |     |
+|        |         |             |            |     |
+
+### Booking Service
+| Topic  | Payload | Description | Extra info | QoS |
+| ------ | ------- | ----------- | ---------- | --- |
+|        |         |             |            |     |
+|        |         |             |            |     |
+
+### Monitoring Service
+| Topic  | Payload | Description | Extra info | QoS |
+| ------ | ------- | ----------- | ---------- | --- |
+|        |         |             |            |     |
+|        |         |             |            |     |
+
+### Logging Service
+| Topic  | Payload | Description | Extra info | QoS |
+| ------ | ------- | ----------- | ---------- | --- |
+|        |         |             |            |     |
+|        |         |             |            |     |
