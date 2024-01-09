@@ -37,8 +37,12 @@
 ### Publish
 | Topic  | Payload | Description | Extra info | QoS |
 | ------ | ------- | ----------- | ---------- | --- |
-|        |         |             |            |     |
-|        |         |             |            |     |
+| `dentago/availability/` | `{ "clinicId", "reqId" }` | Sends request to availability service to return available timeslots of a specific clinic to the requesting patient. | *clinicId* is the clinic from which available slots are requested; *reqId* is the uniquely generated id for this speific request | 0 |
+| `dentago/booking/` | `{ "instruction", "slotId", "clinicId", "patientId", "reqId" }` | Sends request to booking service to book a specific timeslot for the requesting patient. | *instruction* = BOOK or CANCEL; *slotId* = timeslot that is to be booked; *clinicId* = the clinic to which the slot belongs; *patientId* = the patient doing the booking; *reqId* = the uniquely generated id for this specific request | 0 |
+| `dentago/authentication/register/` | `{ "patient": { "id", "password", "firstName", "lastName", "refreshToken" }, "reqId" }` | Sends request to authentication service for registering new patient account in the database using the user-submitted information. | *patient* is a JSON object containing the newly registered patient data, including their *refresh token* (String); *reqId* is the uniquely generated id for this specific request (but it is not returned to the client in the HTTP response) | 0 |
+| `dentago/authentication/login/` | `{ "id", "password", "reqId" }` | Sends request to authentication service for logging in patient using provided id and password. | *id* = the unique patient ID; *password* is the patient submitted password; *reqId* is the uniquely generated id for this specific request | 0 |
+| `dentago/authentication/logout/` | `{ "id", "reqId" }` | Sends request to authentication service for logging out patient by deleting user access and refresh tokens. | *id* is the unique patient ID; *reqId* is the uniquely generated id for this specific request (but it is not returned to the client in the HTTP response) | 0 |
+| `dentago/authentication/refresh/+reqId` | `{ "refreshToken", "reqId" }` | Sends request to authentication service to refresh user access token when it expires using refresh token. | *refreshToken* is a String; *reqId* is the uniquely generated id for this specific request (but it is not returned to the client in the HTTP response) | 0 |
 
 ### Subscribe
 | Topic  | Payload | Description | Extra info | QoS |
@@ -67,12 +71,14 @@
 ### Publish
 | Topic  | Payload | Description | Extra info | QoS |
 | ------ | ------- | ----------- | ---------- | --- |
-| - | - | - | - | - |
+| `dentago/availability/+reqId` | `{ "name": [timeslots], ... }` | Publishes an array of all available timeslots for the requested clinic(s) | key = clinic's name; value = array with the clinic's timeslots | 0 |
+| `dentago/monitor/availability/echo` | - | Send echo to monitoring service | Publish an echo-message after a ping is received from the monitoring service | 0 |
 
 ### Subscribe
 | Topic  | Payload | Description | Extra info | QoS |
 | ------ | ------- | ----------- | ---------- | --- |
-| - | - | - | - | - |
+| `dentago/availability/` | `{ "reqId", "clinicId" }` | Retrieves all the available slots for a specified clinicID and a user request | - | 0 |
+| `dentago/monitor/availability/ping` | - | Receive ping from monitoring service | After a ping-message is received, publish an echo to the monitoring service | 0 |
 
 ## Booking Service
 ### Publish
