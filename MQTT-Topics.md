@@ -43,8 +43,12 @@
 ### Subscribe
 | Topic  | Payload | Description | Extra info | QoS |
 | ------ | ------- | ----------- | ---------- | --- |
-|        |         |             |            |     |
-|        |         |             |            |     |
+| `dentago/availability/+reqId` | `{ "timeslots" }` | Receive available timeslots from availability service as per patient request | *timeslots* is an array of JSON objects that are the available timeslots being returned. | 0 |
+| `dentago/booking/+reqId/+clinicId/#` | `{ "status": { "code", "message" }, "timeslot": { object } }` | Receive booking/cancellation confirmation from booking service. | *status* is a JSON object with attributes *code* (int) and *message* (String); *timeslot* is a JSON object containing the newly booked timeslot.  | 0 |
+| `dentago/authentication/register/+reqId` | `{ "status": { "code", "message" }, "patient": { "id", "password", "firstName", "lastName", "refreshToken" }, "accessToken", "reqId" }` | Receive registration confirmation and newly created patient account data from authentication service, including access and refresh json web tokens. | *status* is a JSON object with attributes *code* (int) and *message*(String); *patient* is a JSON object containing the newly registered patient data, including their *refresh token* (String); *accessToken* is a String-form web token that stores client-side session info for user authentication; *reqId* is the uniquely generated id for this specific request (but it is not returned to the client in the HTTP response) | 0 |
+| `dentago/authentication/login/+reqId` | `{ "status": { "code", "message" }, "patient": { "id", "password", "refreshToken" }, "accessToken", "reqId" }` | Receive login confirmation and newly created patient account data from authentication service, including access and refresh json web tokens. | *status* is a JSON object with attributes *code* (int) and *message*(String); *patient* is a JSON object containing the newly registered patient data, including their *refresh token* (String); *accessToken* is a String-form web token that stores client-side session info for user authentication; *reqId* is the uniquely generated id for this specific request (but it is not returned to the client in the HTTP response) | 0 |
+| `dentago/authentication/logout/+reqId` | `{ "status": { "code", "message" }, "reqId" }` | Receive logout confirmation | *status* is a JSON object with attributes *code* (int) and *message*(String); *reqId* is the uniquely generated id for this specific request (but it is not returned to the client in the HTTP response) | 0 |
+| `dentago/authentication/refresh/+reqId` | `{ "status": { "code", "message" }, "accessToken", "reqId" }` | Receive token refresh confirmation and newly created patient access web token | *status* is a JSON object with attributes *code* (int) and *message*(String); *accessToken* is a String-form web token that stores client-side session info for user authentication; *reqId* is the uniquely generated id for this specific request (but it is not returned to the client in the HTTP response) | 0 |
 
 ## Authentication Service
 ### Publish
@@ -74,7 +78,7 @@
 ### Publish
 | Topic  | Payload | Description | Extra info | QoS |
 | ------ | ------- | ----------- | ---------- | --- |
-| `dentago/booking/+reqId/+clinicId/+response` | `{ "status": { object }, "timeslot": { object } }` | Provide booking/cancellation confirmation to patient API. | *status* is a JSON object with attributes *code* (int) and *message* (String); *timeslot* is a JSON object containing the newly booked timeslot.  | 0 |
+| `dentago/booking/+reqId/+clinicId/+response` | `{ "status": { "code", "message" }, "timeslot": { object } }` | Provide booking/cancellation confirmation to patient API. | *status* is a JSON object with attributes *code* (int) and *message* (String); *timeslot* is a JSON object containing the newly booked timeslot.  | 0 |
 
 ### Subscribe
 | Topic  | Payload | Description | Extra info | QoS |
