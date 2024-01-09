@@ -63,25 +63,23 @@
 ### Publish
 | Topic  | Payload | Description | Extra info | QoS |
 | ------ | ------- | ----------- | ---------- | --- |
-|        |         |             |            |     |
-|        |         |             |            |     |
+| - | - | - | - | - |
 
 ### Subscribe
 | Topic  | Payload | Description | Extra info | QoS |
 | ------ | ------- | ----------- | ---------- | --- |
-|        |         |             |            |     |
-|        |         |             |            |     |
+| - | - | - | - | - |
 
 ## Booking Service
 ### Publish
 | Topic  | Payload | Description | Extra info | QoS |
 | ------ | ------- | ----------- | ---------- | --- |
-| - | - | - | - | - |
+| `dentago/booking/+reqId/+clinicId/+response` | `{ "status": { object }, "timeslot": { object } }` | Provide booking/cancellation confirmation to patient API. | *status* is a JSON object with attributes *code* (int) and *message* (String); *timeslot* is a JSON object containing the newly booked timeslot.  | 0 |
 
 ### Subscribe
 | Topic  | Payload | Description | Extra info | QoS |
 | ------ | ------- | ----------- | ---------- | --- |
-| - | - | - | - | - |
+| `dentago/booking/` | `{ "instruction", "slotId", "clinicId", "patientId", "reqId" }` | Receive request from patient API to book or cancel a specific timeslot for the requesting patient. | *instruction* is BOOK or CANCEL, *slotId* is timeslot that is to be booked, *clinicId* is the clinic to which the slot belongs, *patientId* is the patient doing the booking, *reqId* is the uniquely generated id for this specific request | 0 |
 
 ## Monitoring Service
 ### Publish
