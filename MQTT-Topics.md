@@ -76,25 +76,27 @@
 ### Publish
 | Topic  | Payload | Description | Extra info | QoS |
 | ------ | ------- | ----------- | ---------- | --- |
-|        |         |             |            |     |
-|        |         |             |            |     |
+| - | - | - | - | - |
 
 ### Subscribe
 | Topic  | Payload | Description | Extra info | QoS |
 | ------ | ------- | ----------- | ---------- | --- |
-|        |         |             |            |     |
-|        |         |             |            |     |
+| - | - | - | - | - |
 
 ## Monitoring Service
 ### Publish
 | Topic  | Payload | Description | Extra info | QoS |
 | ------ | ------- | ----------- | ---------- | --- |
-| - | - | - | - | - |
+| `dentago/monitor/booking/ping` | - | Ping booking service | - | 0 |
+| `dentago/monitor/dentago/ping` | - | Ping patient API | - | 0 |
+| `dentago/monitor/dentist/ping` | - | Ping dentist API | - | 0 |
+| `dentago/monitor/availability/ping` | - | Ping availability service | - | 0 |
+| `dentago/monitor/logging/ping` | - | Ping logging service | - | 0 |
 
 ### Subscribe
 | Topic  | Payload | Description | Extra info | QoS |
 | ------ | ------- | ----------- | ---------- | --- |
-| - | - | - | - | - |
+| `dentago/monitor/+/echo` | - | Receives echo from monitored services | - | 0 |
 
 ## Logging Service
 ### Publish
