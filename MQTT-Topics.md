@@ -1,5 +1,5 @@
 ### Table of Contents
-- [Dentist API]()
+- [Dentist API](#dentist-api)
 - [Patient API]()
 - [Authentication Service]()
 - [Availability Service]()
