@@ -1,3 +1,14 @@
+### Table of Contents
+- [Use Case Diagram](#use-case-diagram)
+- [Functional Requirements](#functional-requirements)
+- [User Stories](#user-stories)
+- [Quality Attribute Requirements](#quality-attribute-requirements)
+- [Quality Attribute Scenarios](#quality-attribute-scenarios)
+- [Constraints](#constraints)
+
+## Use Case Diagram
+![image](https://github.com/user-attachments/assets/84600562-58c2-4234-b1aa-4cb8143c0803)
+
 ## Functional Requirements
 
 - FR1: The system shall provide a web-based graphical user interface for patients.
