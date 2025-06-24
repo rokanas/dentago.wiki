@@ -1,16 +1,16 @@
-# Table of Contents
-- [Component Diagram](#component-diagram)
-- [Deployment Diagram](#deployment-diagram)
-- [Architectural Decision Record (ADR)](#architectural-decision-record-(adr))
+### Table of Contents
+- [Component Diagram {Development View)](#component-diagram-development-view)
+- [Deployment Diagram (Physical View)](#deployment-diagram-physical-view)
+- [Architectural Decision Record (ADR)](#architectural-decision-record-adr)
     - [Context](#context)
     - [Decisions](#decisions)
     - [Consequences](#consequences)
     - [Considered Alternatives](#considered-alternatives)
 
-# Component Diagram
+# Component Diagram (Development View)
 ![Final Component Diagram](https://github.com/user-attachments/assets/f110f20b-3380-4279-b43b-94bde26438ff)
 
-# Deployment Diagram
+# Deployment Diagram (Physical View)
 ![Final Deployment Diagram](https://github.com/user-attachments/assets/95db38bd-7c1e-457c-accb-4d9041dc22a5)
 
 # Architectural Decision Record (ADR)
