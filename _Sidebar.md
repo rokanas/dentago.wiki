@@ -1,18 +1,18 @@
 [Home](Home)
 
-##### System Overview
+#### System Overview
 
 - [Key Features](key-features)
 - [Requirements](requirements)
 
-##### Technical Documentation
+#### Technical Documentation
 
 - [System Architecture](system-architecture)
 - [Technical Stack](technical-stack)
 - [MQTT-Topics](mqtt-topics)
 - [Schemas](schemas)
 
-##### Development
+#### Development
 
 - [Contribution Guidelines](contribution-guidelines)
 - [Contributor Roles](contributor-roles)
