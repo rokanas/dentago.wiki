@@ -1,5 +1,5 @@
 ### Table of Contents
-- [Presentation Layer (Web-App Client)](#presentation-layer-(web-app-client))
+- [Presentation Layer (Web-App Client)](#presentation-layer-web-app-client)
 - [Logic Layer](#logic-layer)
 - [Data Layer](#data-layer)
 
