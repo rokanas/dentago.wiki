@@ -1,5 +1,3 @@
-# Landing page for the **Dentago** wiki!
-
 In this wiki, you can find some of the relevant information to ensure everyone is building their systems using the same information (for example, the database schemas and MQTT topics used to communication for each service).
 
 ## Main repositories of the system
